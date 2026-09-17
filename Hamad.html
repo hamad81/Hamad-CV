@@ -1,91 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Hamad Ban Badr CV">
-
-    <meta name="keywords" content="Hamad Ban Badr, IT, CV">
-
-    <meta name="author" content="Hamad Ban Badr">
-
-    <title>Hamad Ban Badr CV</title>
-
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamad Ban Badr CV</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<button id="menuBtn">☰</button>
 
-    <div class="cv">
+<nav id="navbar">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#information">Skills</a>
+<a href="#contact">Contact</a>
+<a href="#projects">Projects</a>
+</nav>
 
-        <!-- Profile Section -->
-        <section class="profile">
+<main>
 
-            <!-- Logo -->
-            <div class="logo">
-                HB
-            </div>
+<header id="home">
+<p>WELCOME</p>
+<h1>Hamad Ban Badr</h1>
+<h2>Information Technology Student</h2>
+<p>Welcome to my personal CV website.</p>
+<a href="#about">Explore My CV</a>
+</header>
 
-            <!-- الاسم -->
-            <h1>Hamad Ban Badr</h1>
+<section id="about">
+<p>01</p>
+<h2>About Me</h2>
+<p>I was born on March 24, 2006, in Yemen. Later, I moved to Saudi Arabia and started my education in Riyadh.</p>
+<p>I graduated from Abi Tamam High School in 2025 with a GPA of 96%.</p>
+<ul>
+<li>Date of Birth: March 24, 2006</li>
+<li>Place of Birth: Yemen</li>
+<li>High School: Abi Tamam High School</li>
+<li>Graduation: 2025</li>
+<li>GPA: 96%</li>
+</ul>
+</section>
 
-            <!-- التخصص -->
-            <p>Information Technology</p>
+<section id="information">
+<p>02</p>
+<h2>My Information</h2>
 
-        </section>
+<article><h3>Major</h3><p>Information Technology</p></article>
+<article><h3>Languages</h3><p>Arabic, English</p></article>
+<article><h3>Programming</h3><p>HTML, CSS, JavaScript</p></article>
+<article><h3>Frameworks</h3><p>Bootstrap, Tailwind, React</p></article>
+<article><h3>Projects</h3><p>Bookstore Website</p></article>
+<article><h3>Activities</h3><p>University Activities</p></article>
+</section>
 
+<section id="contact">
+<p>03</p>
+<h2>Contact Me</h2>
 
-        <!-- Information Section -->
-        <section class="information">
+<form id="contactForm">
+<label for="name">Name</label>
+<input id="name" required pattern="[A-Za-z ]{3,30}">
 
-            <!-- التخصص -->
-            <div class="box">
-                <h2>Major</h2>
-                <p>Information Technology</p>
-            </div>
+<label for="email">Email</label>
+<input type="email" id="email" required>
 
+<label for="phone">Phone</label>
+<input id="phone" type="tel" required pattern="[0-9]{9,15}">
 
-            <!-- اللغات -->
-            <div class="box">
-                <h2>Languages</h2>
-                <p>Arabic, English</p>
-            </div>
+<label for="message">Message</label>
+<textarea id="message" required minlength="5"></textarea>
 
+<button type="submit">Send Message</button>
+<p id="formMessage"></p>
+</form>
+</section>
 
-            <!-- لغات البرمجة -->
-            <div class="box">
-                <h2>Programming Languages</h2>
-                <p>HTML, CSS, JavaScript, </p>
-            </div>
+<section id="projects">
+<p>04</p>
+<h2>My Projects</h2>
 
-            <div class="box">
-                <h2>Programming Languages framework</h2>
-                <p>Bootstrap , Tailwind ,React, </p>
-            </div>
+<img id="carouselImage" src="image1.jpg" alt="Bookstore Website">
 
+<h3>Bookstore Website</h3>
 
-            <!-- المشاريع -->
-            <div class="box">
-                <h2>Projects</h2>
-                <p>Bookstore Website</p>
-            </div>
+<button id="prevBtn">← Previous</button>
+<button id="nextBtn">Next →</button>
+</section>
 
+<footer>© 2026 Hamad Ban Badr</footer>
 
-            <!-- الفعاليات -->
-            <div class="box">
-                <h2>Activities</h2>
-                <p>University Activities</p>
-            </div>
+</main>
 
-        </section>
+<button id="topBtn">↑</button>
 
-    </div>
-
+<script src="script.js"></script>
 </body>
-
 </html>
