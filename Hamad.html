@@ -1,100 +1,125 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamad Ban Badr CV</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamad Ban Badr CV</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
 </head>
 
 <body>
 
-<button id="menuBtn">☰</button>
+    <button id="menuBtn">☰</button>
 
-<nav id="navbar">
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#information">Skills</a>
-<a href="#contact">Contact</a>
-<a href="#projects">Projects</a>
-</nav>
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#information">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+    </nav>
 
-<main>
+    <main>
 
-<header id="home">
-<p>WELCOME</p>
-<h1>Hamad Ban Badr</h1>
-<h2>Information Technology Student</h2>
-<p>Welcome to my personal CV website.</p>
-<a href="#about">Explore My CV</a>
-</header>
+        <header id="home">
+            <p>WELCOME</p>
+            <h1>Hamad Ban Badr</h1>
+            <h2>Information Technology Student</h2>
+            <p>Welcome to my personal CV website.</p>
+            <a href="#about">Explore My CV</a>
+        </header>
 
-<section id="about">
-<p>01</p>
-<h2>About Me</h2>
-<p>I was born on March 24, 2006, in Yemen. Later, I moved to Saudi Arabia and started my education in Riyadh.</p>
-<p>I graduated from Abi Tamam High School in 2025 with a GPA of 96%.</p>
-<ul>
-<li>Date of Birth: March 24, 2006</li>
-<li>Place of Birth: Yemen</li>
-<li>High School: Abi Tamam High School</li>
-<li>Graduation: 2025</li>
-<li>GPA: 96%</li>
-</ul>
-</section>
+        <section id="about">
+            <p>01</p>
+            <h2>About Me</h2>
+            <p>I was born on March 24, 2006, in Yemen. Later, I moved to Saudi Arabia and started my education in
+                Riyadh.</p>
+            <p>I graduated from Abi Tamam High School in 2025 with a GPA of 96%.</p>
+            <ul>
+                <li>Date of Birth: March 24, 2006</li>
+                <li>Place of Birth: Yemen</li>
+                <li>High School: Abi Tamam High School</li>
+                <li>Graduation: 2025</li>
+                <li>GPA: 96%</li>
+            </ul>
+        </section>
 
-<section id="information">
-<p>02</p>
-<h2>My Information</h2>
+        <section id="information">
+            <p>02</p>
+            <h2>My Information</h2>
 
-<article><h3>Major</h3><p>Information Technology</p></article>
-<article><h3>Languages</h3><p>Arabic, English</p></article>
-<article><h3>Programming</h3><p>HTML, CSS, JavaScript</p></article>
-<article><h3>Frameworks</h3><p>Bootstrap, Tailwind, React</p></article>
-<article><h3>Projects</h3><p>Bookstore Website</p></article>
-<article><h3>Activities</h3><p>University Activities</p></article>
-</section>
+            <article>
+                <h3>Major</h3>
+                <p>Information Technology</p>
+            </article>
+            <article>
+                <h3>Languages</h3>
+                <p>Arabic, English</p>
+            </article>
+            <article>
+                <h3>Programming</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </article>
+            <article>
+                <h3>Frameworks</h3>
+                <p>Bootstrap, Tailwind, React</p>
+            </article>
+            <article>
+                <h3>Projects</h3>
+                <p>Bookstore Website</p>
+            </article>
+            <article>
+                <h3>Activities</h3>
+                <p>University Activities</p>
+            </article>
+        </section>
 
-<section id="contact">
-<p>03</p>
-<h2>Contact Me</h2>
+        <section id="contact">
+            <p>03</p>
+            <h2>Contact Me</h2>
 
-<form id="contactForm">
-<label for="name">Name</label>
-<input id="name" required pattern="[A-Za-z ]{3,30}">
+            <form id="contactForm">
+                <label for="name">Name</label>
+                <input id="name" required pattern="[A-Za-z ]{3,30}">
 
-<label for="email">Email</label>
-<input type="email" id="email" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
 
-<label for="phone">Phone</label>
-<input id="phone" type="tel" required pattern="[0-9]{9,15}">
+                <label for="phone">Phone</label>
+                <input id="phone" type="tel" required pattern="[0-9]{9,15}">
 
-<label for="message">Message</label>
-<textarea id="message" required minlength="5"></textarea>
+                <label for="message">Message</label>
+                <textarea id="message" required minlength="5"></textarea>
 
-<button type="submit">Send Message</button>
-<p id="formMessage"></p>
-</form>
-</section>
+                <button type="submit">Send Message</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
 
-<section id="projects">
-<p>04</p>
-<h2>My Projects</h2>
+        <section id="projects">
+            <p>04</p>
+            <h2>My Projects</h2>
 
-<img id="carouselImage" src="image1.jpg" alt="Bookstore Website">
+          <img id="carouselImage" src="Reading Shelves.png" alt="Bookstore Website">
 
-<h3>Bookstore Website</h3>
+            <h3>Bookstore Website</h3>
 
-<button id="prevBtn">← Previous</button>
-<button id="nextBtn">Next →</button>
-</section>
+            <button id="prevBtn">← Previous</button>
+            <button id="nextBtn">Next →</button>
+        </section>
 
-<footer>© 2026 Hamad Ban Badr</footer>
 
-</main>
+        <footer>© 2026 Hamad Ban Badr</footer>
 
-<button id="topBtn">↑</button>
+    </main>
 
-<script src="script.js"></script>
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
 </body>
+
 </html>

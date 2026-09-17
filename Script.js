@@ -33,15 +33,24 @@ topBtn.onclick=()=>{
 };
 
 // Carousel
-const images=["image1.jpg","image2.jpg","image3.jpg"];
+const images=[
+    "images/Rading Shelves.png",
+    "images/Palestin.png",
+    "images/Number guessing.png"
+];
+
 let current=0;
+
+function showImage(){
+    carouselImage.src=images[current];
+}
 
 nextBtn.onclick=()=>{
     current=(current+1)%images.length;
-    carouselImage.src=images[current];
+    showImage();
 };
 
 prevBtn.onclick=()=>{
     current=(current-1+images.length)%images.length;
-    carouselImage.src=images[current];
+    showImage();
 };

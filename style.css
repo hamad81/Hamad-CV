@@ -1,50 +1,242 @@
+ * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
 
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial;background:#eef1f5;color:#222}
+html {
+    scroll-behavior: smooth
+}
 
-#menuBtn,#topBtn{position:fixed;background:navy;color:white;border:0;cursor:pointer}
-#menuBtn{top:15px;right:20px;padding:10px 15px;font-size:18px;z-index:10}
-#navbar{position:fixed;top:60px;right:20px;background:white;padding:10px;display:none;z-index:9}
-#navbar.show{display:flex;flex-direction:column}
-#navbar a{color:navy;text-decoration:none;padding:10px 15px}
+body {
+    font-family: Arial;
+    background: #eef1f5;
+    color: #222
+}
 
-main{max-width:1000px;margin:auto;background:white}
-header{min-height:100vh;padding:80px;display:flex;flex-direction:column;justify-content:center;background:#f7f8fa}
-header h1{font-size:60px;margin:20px 0 10px}
-header h2,section h3{color:navy}
-header p{margin:15px 0;color:#666;line-height:1.8}
-header a{background:navy;color:white;padding:12px 20px;text-decoration:none;width:max-content}
+#menuBtn,
+#topBtn {
+    position: fixed;
+    background: navy;
+    color: white;
+    border: 0;
+    cursor: pointer
+}
 
-section{padding:80px;border-top:1px solid #ddd;min-height:70vh}
-section>h2{font-size:35px;margin:15px 0 30px}
-section>p{color:#666;line-height:1.8;margin-bottom:15px}
+#menuBtn {
+    top: 15px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 18px;
+    z-index: 10
+}
 
-#about ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}
-#about li,#information article{background:#f4f5f7;padding:18px;border-left:4px solid navy}
+#navbar {
+    position: fixed;
+    top: 60px;
+    right: 20px;
+    background: white;
+    padding: 10px;
+    display: none;
+    z-index: 9
+}
 
-#information{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-#information>p,#information>h2{grid-column:1/-1}
+#navbar.show {
+    display: flex;
+    flex-direction: column
+}
 
-#contactForm{max-width:600px;display:flex;flex-direction:column;gap:8px}
-#contactForm input,#contactForm textarea{padding:12px;border:1px solid #ccc;border-radius:5px}
-#contactForm textarea{height:120px}
-#contactForm button,#projects button{padding:12px;background:navy;color:white;border:0;border-radius:5px;cursor:pointer}
+#navbar a {
+    color: navy;
+    text-decoration: none;
+    padding: 10px 15px
+}
 
-#projects{text-align:center}
-#projects>p{text-align:left}
-#carouselImage{width:100%;max-width:650px;height:350px;object-fit:cover;border-radius:8px}
-#projects h3{margin:20px}
+main {
+    max-width: 1000px;
+    margin: auto;
+    background: white
+}
 
-#topBtn{right:20px;bottom:20px;width:45px;height:45px;border-radius:50%;font-size:20px;display:none}
-#topBtn.show{display:block}
+header {
+    min-height: 100vh;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #f7f8fa
+}
 
-footer{padding:25px;text-align:center;background:#111;color:white}
+header h1 {
+    font-size: 60px;
+    margin: 20px 0 10px
+}
 
-@media(max-width:700px){
-header,section{padding:60px 25px}
-header h1{font-size:40px}
-#about ul,#information{grid-template-columns:1fr}
-#information>p,#information>h2{grid-column:auto}
-#carouselImage{height:250px}
+header h2,
+section h3 {
+    color: navy
+}
+
+header p {
+    margin: 15px 0;
+    color: #666;
+    line-height: 1.8
+}
+
+header a {
+    background: navy;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    width: max-content
+}
+
+section {
+    padding: 80px;
+    border-top: 1px solid #ddd;
+    min-height: 70vh
+}
+
+section>h2 {
+    font-size: 35px;
+    margin: 15px 0 30px
+}
+
+section>p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px
+}
+
+#about ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 25px
+}
+
+#about li,
+#information article {
+    background: #f4f5f7;
+    padding: 18px;
+    border-left: 4px solid navy
+}
+
+#information {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px
+}
+
+#information>p,
+#information>h2 {
+    grid-column: 1/-1
+}
+
+#contactForm {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px
+}
+
+#contactForm textarea {
+    height: 120px
+}
+
+#contactForm button,
+#projects button {
+    padding: 12px;
+    background: navy;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer
+}
+
+#projects {
+    text-align: center
+}
+
+#projects>p {
+    text-align: left
+}
+
+#carouselImage {
+    width: 100%;
+    max-width: 650px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+#projects h3 {
+    margin: 20px
+}
+
+#projects button {
+    margin: 5px
+}
+
+#topBtn {
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: none
+}
+
+#topBtn.show {
+    display: block
+}
+
+main>img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 30px auto
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #111;
+    color: white
+}
+
+@media(max-width:700px) {
+
+    header,
+    section {
+        padding: 60px 25px
+    }
+
+    header h1 {
+        font-size: 40px
+    }
+
+    #about ul,
+    #information {
+        grid-template-columns: 1fr
+    }
+
+    #information>p,
+    #information>h2 {
+        grid-column: auto
+    }
+
+    #carouselImage {
+        height: 250px
+    }
+
 }
