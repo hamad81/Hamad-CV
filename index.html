@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamad Ban Badr CV</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="Script.js" defer></script>
+</head>
+
+<body>
+
+    <button id="menuBtn" class="menu-button">☰</button>
+
+    <nav id="navbar" class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#information">Skills</a>
+        <a href="#clock">Clock</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+    </nav>
+
+    <main class="main-container">
+
+        <!-- الصفحة الرئيسية -->
+        <header id="home" class="hero-section">
+            <p class="welcome-text">WELCOME</p>
+            <h1>Hamad Ban Badr</h1>
+            <h2>Information Technology Student</h2>
+            <p>Welcome to my personal CV website.</p>
+            <a class="main-link" href="#about">Explore My CV</a>
+            <div class="hero-contacts" aria-label="Contact information">
+                <div class="hero-contact-card">
+                    <strong>Email:</strong> <a href="mailto:hamadtt775@gmail.com">hamadtt775@gmail.com</a>
+                </div>
+                <div class="hero-contact-card">
+                    <strong>Phone:</strong> <a href="tel:0652932927">0652932927</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- نبذة عني -->
+        <section id="about" class="content-section">
+            <p class="section-number">01</p>
+            <h2 class="section-title">About Me</h2>
+
+            <ul class="about-list">
+                <li>Date of Birth: March 24, 2006</li>
+                <li>Place of Birth: Yemen</li>
+                <li>High School: Abi Tamam High School</li>
+                <li>Graduation: 2025</li>
+                <li>GPA: 96%</li>
+            </ul>
+        </section>
+
+        <!-- معلوماتي ومهاراتي -->
+        <section id="information" class="content-section">
+            <p class="section-number">02</p>
+            <h2 class="section-title">My Information</h2>
+
+            <article class="info-card">
+                <h3>Major</h3>
+                <p>Information Technology</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Languages</h3>
+                <p>Arabic, English</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Programming</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Frameworks</h3>
+                <p>Bootstrap, Tailwind, React</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Projects</h3>
+                <p>Bookstore Website</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Activities</h3>
+                <p>University Activities</p>
+            </article>
+        </section>
+
+        <!-- جدول دراستي -->
+        <section id="education" class="content-section">
+            <p class="section-number">03</p>
+            <h2 class="section-title">Education</h2>
+
+            <div class="table-container">
+                <table class="education-table">
+                    <thead>
+                        <tr>
+                            <th>Education</th>
+                            <th>Year</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Abi Tamam High School</td>
+                            <td>2025</td>
+                            <td>96%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Information Technology</td>
+                            <td>Current</td>
+                            <td>Student</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ساعة الرياض -->
+        <section id="clock" class="content-section">
+            <p class="section-number">04</p>
+            <h2 class="section-title">Riyadh</h2>
+            <div class="clock-card">
+                <h3 id="clockCity">Loading city...</h3>
+
+                <p id="clockTime" class="clock-time">
+                    Loading time...
+                </p>
+
+                <p id="clockDate" class="clock-date"></p>
+
+                <p id="clockStatus" class="clock-status">
+                    Using your device clock for Riyadh time.
+                </p>
+            </div>
+        </section>
+
+        <!-- الشهادات -->
+        <section id="certificates" class="content-section certificates-section">
+            <p class="section-number">05</p>
+            <h2 class="section-title">Certificates</h2>
+
+            <div class="certificate-card">
+                <button id="certificatePreview" class="certificate-preview" type="button"
+                    aria-label="View certificate enlarged">
+                    <img class="certificate-image" src="images/Certificate.jpeg" alt="Certificate">
+                </button>
+            </div>
+        </section>
+
+        <!-- التواصل معي -->
+        <section id="contact" class="content-section">
+            <p class="section-number">06</p>
+            <h2 class="section-title">Contact Me</h2>
+
+            <form id="contactForm" class="contact-form">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required pattern="[A-Za-z ]{3,30}">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{9,15}">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required minlength="5"></textarea>
+
+                <button type="submit" class="submit-button">
+                    Send Message
+                </button>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+        </section>
+
+        <!-- مشاريعي -->
+        <section id="projects" class="content-section projects-section">
+            <p class="section-number">07</p>
+            <h2 class="section-title">My Projects</h2>
+
+            <img id="carouselImage" class="project-image" src="images/Reading Shelves.png" alt="Bookstore Website">
+
+            <h3 id="projectTitle">Bookstore Website</h3>
+
+            <div class="project-buttons">
+                <button id="prevBtn">← Previous</button>
+                <button id="nextBtn">Next →</button>
+            </div>
+        </section>
+
+        <!-- نهاية الموقع -->
+        <footer class="footer">
+            <p>© 2026 Hamad Ban Badr</p>
+        </footer>
+
+    </main>
+
+    <dialog id="certificateDialog" class="certificate-dialog" aria-label="Certificate enlarged view">
+        <div class="certificate-dialog-content">
+            <button id="certificateDialogClose" class="certificate-dialog-close" type="button"
+                aria-label="Close enlarged certificate">&times;</button>
+            <img class="certificate-dialog-image" src="images/Certificate.jpeg" alt="Certificate enlarged">
+        </div>
+    </dialog>
+
+    <button id="topBtn" class="top-button">↑</button>
+
+</body>
+
+</html>
