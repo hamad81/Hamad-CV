@@ -18,7 +18,7 @@
         <a href="#about">About</a>
         <a href="#information">Skills</a>
         <a href="#clock">Clock</a>
-        <a href="#media">Media</a>
+        <a href="#certificates">Certificates</a>
         <a href="#contact">Contact</a>
         <a href="#projects">Projects</a>
     </nav>
@@ -32,23 +32,20 @@
             <h2>Information Technology Student</h2>
             <p>Welcome to my personal CV website.</p>
             <a class="main-link" href="#about">Explore My CV</a>
+            <div class="hero-contacts" aria-label="Contact information">
+                <div class="hero-contact-card">
+                    <strong>Email:</strong> <a href="mailto:hamadtt775@gmail.com">hamadtt775@gmail.com</a>
+                </div>
+                <div class="hero-contact-card">
+                    <strong>Phone:</strong> <a href="tel:0652932927">0652932927</a>
+                </div>
+            </div>
         </header>
 
         <!-- نبذة عني -->
         <section id="about" class="content-section">
             <p class="section-number">01</p>
             <h2 class="section-title">About Me</h2>
-
-            <p class="description">
-                I was born on March 24, 2006, in Yemen.
-                Later, I moved to Saudi Arabia and started
-                my education in Riyadh.
-            </p>
-
-            <p class="description">
-                I graduated from Abi Tamam High School in
-                2025 with a GPA of 96%.
-            </p>
 
             <ul class="about-list">
                 <li>Date of Birth: March 24, 2006</li>
@@ -141,41 +138,21 @@
                 <p id="clockDate" class="clock-date"></p>
 
                 <p id="clockStatus" class="clock-status">
-                    Getting time using Fetch API...
+                    Using your device clock for Riyadh time.
                 </p>
             </div>
         </section>
 
-        <!-- الفيديو والصوت -->
-        <section id="media" class="content-section">
+        <!-- الشهادات -->
+        <section id="certificates" class="content-section certificates-section">
             <p class="section-number">05</p>
-            <h2 class="section-title">My Media</h2>
+            <h2 class="section-title">Certificates</h2>
 
-            <p class="description">
-                Watch the video and listen to the audio
-                at the same time.
-            </p>
-
-            <div class="media-card">
-
-                <video id="myVideo" class="media-video" playsinline preload="metadata">
-                    <source src="16071000_1080_1920_60fps.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <audio id="myAudio" preload="metadata">
-                    <source src="dcpoke__birds-singing-03(chosic.com).mp3" type="audio/mpeg">
-                    Your browser does not support audio.
-                </audio>
-
-                <button id="mediaPlayBtn" class="media-button">
-                    Play Video and Audio
+            <div class="certificate-card">
+                <button id="certificatePreview" class="certificate-preview" type="button"
+                    aria-label="View certificate enlarged">
+                    <img class="certificate-image" src="images/Certificate.jpeg" alt="Certificate">
                 </button>
-
-                <p id="mediaStatus" class="media-status">
-                    Press the button to play both together.
-                </p>
-
             </div>
         </section>
 
@@ -212,7 +189,7 @@
             <p class="section-number">07</p>
             <h2 class="section-title">My Projects</h2>
 
-            <img id="carouselImage" class="project-image" src="Reading Shelves.png" alt="Bookstore Website">
+            <img id="carouselImage" class="project-image" src="images/Reading Shelves.png" alt="Bookstore Website">
 
             <h3 id="projectTitle">Bookstore Website</h3>
 
@@ -228,6 +205,14 @@
         </footer>
 
     </main>
+
+    <dialog id="certificateDialog" class="certificate-dialog" aria-label="Certificate enlarged view">
+        <div class="certificate-dialog-content">
+            <button id="certificateDialogClose" class="certificate-dialog-close" type="button"
+                aria-label="Close enlarged certificate">&times;</button>
+            <img class="certificate-dialog-image" src="images/Certificate.jpeg" alt="Certificate enlarged">
+        </div>
+    </dialog>
 
     <button id="topBtn" class="top-button">↑</button>
 
